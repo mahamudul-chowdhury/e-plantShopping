@@ -1,4 +1,3 @@
-import React from 'react';
 import { useSelector, useDispatch } from 'react-redux';
 import { removeItem, updateQuantity } from './CartSlice';
 import './CartItem.css';
@@ -6,8 +5,6 @@ import './CartItem.css';
 const CartItem = ({ onContinueShopping }) => {
   const cart = useSelector(state => state.cart.items);
   const dispatch = useDispatch();
-
-  // Calculate total amount for all products in the cart
   const calculateTotalAmount = () => {
     return cart.reduce((total, item) => {
       const itemCost = parseFloat(item.cost.replace('$', ''));
@@ -25,8 +22,6 @@ const CartItem = ({ onContinueShopping }) => {
     alert('Coming Soon: Functionality to be added for future reference');
   };
 
-
-
   const handleIncrement = (item) => {
     dispatch(updateQuantity({ name: item.name, quantity: item.quantity + 1 }));
   };
@@ -42,8 +37,6 @@ const CartItem = ({ onContinueShopping }) => {
   const handleRemove = (item) => {
     dispatch(removeItem(item.name));
   };
-
-  // Calculate total cost based on quantity for an item
   const calculateTotalCost = (item) => {
     const itemCost = parseFloat(item.cost.replace('$', ''));
     return itemCost * item.quantity;
@@ -81,5 +74,4 @@ const CartItem = ({ onContinueShopping }) => {
 };
 
 export default CartItem;
-
 

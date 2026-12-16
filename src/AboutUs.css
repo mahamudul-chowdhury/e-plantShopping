@@ -1,8 +1,8 @@
 .about-us-container {
-    width: 1000px;
-    /* margin: 0 auto; */
-    /* padding: 20px; */
-    /* background-color: red; */
+    max-width: 1000px;
+    
+    
+    
     text-align: justify;
   }
   
@@ -23,11 +23,4 @@
   .about-us-content {
     font-size: 18px;
     margin-bottom: 20px;
-  }
-  .plant_logo_right{
-    text-align: right;
-  }
-
-  .plant_logo_left{
-    text-align: left;
   }
