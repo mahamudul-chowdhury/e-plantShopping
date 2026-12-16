@@ -4,6 +4,8 @@
 
 e-plantShopping is a React and Redux shopping cart application for Paradise Nursery. Users can browse houseplants grouped by category, add plants to a cart, update quantities, remove items, and view the total cart amount.
 
+Built as the final project for IBM's Developing Front-End Apps with React course.
+
 ### Live Website
 
 https://mahamudul-chowdhury.github.io/e-plantShopping/
@@ -17,7 +19,8 @@ https://mahamudul-chowdhury.github.io/e-plantShopping/
 - Navbar with Home, Plants, and Cart links
 - Dynamic cart icon showing the total number of items
 - Redux cart state managed with Redux Toolkit
-- Shopping cart page with item totals, quantity controls, delete, continue shopping, and checkout buttons
+- Shopping cart page with increase, decrease, and delete controls
+- Calculated total cart amount and checkout / continue shopping actions
 
 ### Technologies Used
 
@@ -27,7 +30,7 @@ https://mahamudul-chowdhury.github.io/e-plantShopping/
 - Vite
 - CSS
 
-### Running the Application
+### Running Locally
 
 ```bash
 npm install
